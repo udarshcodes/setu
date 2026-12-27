@@ -1,7 +1,7 @@
 import os
-import requests
+
 import base64
-import json
+
 from openai import OpenAI
 
 MODE = os.environ.get("GEMMA_MODE", "local")
